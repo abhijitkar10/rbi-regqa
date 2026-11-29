@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-29
+
+- GitHub repo topics added for discoverability.
+
 ## 2026-11-25
 
 - Layout check of the PDF (no overfull boxes or undefined references); reproduce.sh now flags Overfull warnings.
