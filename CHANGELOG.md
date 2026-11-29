@@ -2,6 +2,8 @@
 
 ## 2026-11-29
 
+- `scripts/audit_ui.py`: local one-question-per-screen audit page with Y/N keys that save straight into the audit CSVs.
+
 - GitHub repo topics added for discoverability.
 
 ## 2026-11-25

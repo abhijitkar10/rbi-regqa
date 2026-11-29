@@ -1,6 +1,8 @@
 # Hand audit (Abhijit)
 
-Open each CSV in Numbers, Excel or Google Sheets, fill the CAPITALISED columns, save as CSV with the same name. About 3 hours in all.
+**Faster way for the two Y/N sheets:** run `.venv/bin/python scripts/audit_ui.py` and open http://localhost:8765. One question per screen (question first, evidence quote highlighted in the paragraph); press Y or N, and each answer is saved straight into the CSV, so you can stop and resume anytime. Backspace clears a row; arrows move. It runs only on your machine.
+
+Or open each CSV in Numbers, Excel or Google Sheets, fill the CAPITALISED columns, save as CSV with the same name. About 3 hours in all. The expert sheet needs typed answers, so do that one in a spreadsheet.
 
 | File | Rows | Fill in | What to judge |
 |---|---|---|---|
